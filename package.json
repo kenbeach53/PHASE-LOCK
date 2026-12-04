@@ -1,0 +1,32 @@
+{
+  "name": "phase-lock",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PHASE//LOCK - a metronome that listens back. Adaptive metronome, coupled-oscillator rhythm machine and timing laboratory.",
+  "license": "MIT",
+  "author": "K Hamano",
+  "homepage": "https://kenbeach53.github.io/PHASE-LOCK/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenbeach53/PHASE-LOCK.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/im-fell-english": "^5.3.0",
+    "@fontsource/im-fell-english-sc": "^5.3.0",
+    "@fontsource/share-tech-mono": "^5.3.0",
+    "@fontsource/special-elite": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  }
+}

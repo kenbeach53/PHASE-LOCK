@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local tooling and media (kept outside the repo)
+.vite/
+coverage/
+*.mp4
+*.wav
+*.webm
+.env
+.env.*
